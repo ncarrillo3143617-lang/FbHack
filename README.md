@@ -5,6 +5,7 @@ Es un script con fines educativos e informativos,no me hago responsable del mal 
 # Instalación
 pkg update && upgrade
 
+
 pkg install git
 
 git clone https://github.com/DeadBunny09/FbHack
